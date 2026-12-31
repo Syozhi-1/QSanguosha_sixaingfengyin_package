@@ -1,1 +1,12 @@
+# 版本库只保留可直接覆盖游戏根目录使用的游戏文件（extensions/ image/ audio/ README.md 等）
+# 以下为 AI 辅助/自动化文件，不上传
+PROGRESS.md
+tools/
 .history/
+.vscode/
+.claude/
+.cursor/
+.codex/
+*.xlsx
+*.tmp
+*.bak
